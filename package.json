@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "node scripts/dev-with-api.mjs",
     "dev:vite": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/prerender-seo.mjs",
     "preview": "vite preview",
     "brand:generate": "node scripts/generate-favicons.js"
   },

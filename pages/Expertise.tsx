@@ -54,7 +54,7 @@ const Expertise: React.FC = () => {
            <p className="text-lg text-slate-600 leading-relaxed mb-8">
              Chaque domaine d'expertise est abordé avec une double approche : la vision stratégique pour définir la direction, et l'excellence technique pour garantir la réalisation. Mon objectif est de fournir des solutions robustes, sécurisées et alignées avec vos objectifs à long terme.
            </p>
-           <img src="/photos/IMG_0866.jpg" className="rounded-2xl shadow-lg object-cover h-64 w-full" alt="Charmant Nyungu K. en action" />
+           <img src="/photos/IMG_0866.jpg" className="rounded-2xl shadow-lg object-cover h-64 w-full" alt="Charmant Nyungu K. en action" loading="lazy" decoding="async" />
         </div>
         <div className="bg-slate-50 p-8 rounded-3xl grid grid-cols-2 gap-4">
            {[5, 7, 100, "∞"].map((val, i) => (

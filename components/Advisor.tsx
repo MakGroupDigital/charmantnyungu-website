@@ -51,7 +51,7 @@ const Advisor: React.FC = () => {
       <div className="relative z-10 max-w-5xl mx-auto px-6">
         <div className="text-center mb-12">
             <div className="w-24 h-24 mx-auto mb-6 rounded-full overflow-hidden border-4 border-white shadow-2xl ring-4 ring-amber-400/35">
-              <img src="/photos/IMG_2227.JPG" className="w-full h-full object-cover" alt="Charmant Nyungu K. - AI Advisor" />
+              <img src="/photos/IMG_2227.JPG" className="w-full h-full object-cover" alt="Charmant Nyungu K. - AI Advisor" loading="lazy" decoding="async" />
             </div>
             <p className="cnk-kicker mb-5 justify-center text-amber-700">Conversation augmentee</p>
             <h2 className="text-4xl md:text-5xl font-bold mb-4 text-slate-950">Innovation Advisor <span className="text-amber-600">AI</span></h2>
