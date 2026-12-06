@@ -1,0 +1,88 @@
+{
+  "siteUrl": "https://www.charmantnyungu.com",
+  "defaultImage": "/og-cnk-signature-v3.png",
+  "pages": {
+    "home": {
+      "path": "/",
+      "title": "Charmant Nyungu K. | Consultant en souveraineté numérique",
+      "description": "Charmant Nyungu K., consultant en souveraineté numérique et transformation digitale des institutions africaines : stratégie, data, IA et cybersécurité. Basé à Kinshasa et Dakar.",
+      "keywords": "Charmant Nyungu K, Charmant Nyungu, CNK, consultant souveraineté numérique, transformation digitale institutions, consultant RDC, Kinshasa, Dakar, data science, intelligence artificielle, cybersécurité, Afrique",
+      "h1": "Charmant Nyungu K.",
+      "intro": "Consultant en souveraineté numérique et en transformation digitale, j'accompagne les institutions publiques, les entreprises et les projets structurants : diagnostic, feuille de route, architecture de solutions, sécurisation des données et formation des équipes."
+    },
+    "about": {
+      "path": "/a-propos",
+      "title": "À propos de Charmant Nyungu K. | Parcours et vision",
+      "description": "Le parcours de Charmant Nyungu K., consultant en innovation technologique et souveraineté numérique, engagé pour le développement technologique de l'Afrique.",
+      "keywords": "Charmant Nyungu biographie, parcours Charmant Nyungu K, consultant africain, souveraineté numérique, leadership technologique",
+      "h1": "À propos de Charmant Nyungu K.",
+      "intro": "Parcours, engagements et vision d'un consultant en innovation technologique et en souveraineté numérique basé à Kinshasa et Dakar."
+    },
+    "expertise": {
+      "path": "/expertise",
+      "title": "Expertise | Transformation digitale et souveraineté numérique | Charmant Nyungu K.",
+      "description": "Les domaines d'intervention de Charmant Nyungu K. : transformation digitale des institutions, souveraineté numérique, data et IA, cybersécurité, stratégie digitale et mentorat.",
+      "keywords": "transformation digitale institutions, souveraineté numérique, data science Afrique, cybersécurité RDC, consultant IA Kinshasa, Charmant Nyungu expertise",
+      "h1": "Expertise",
+      "intro": "Transformation digitale des institutions, souveraineté numérique, data et intelligence artificielle, cybersécurité, stratégie digitale, leadership et jeunesse."
+    },
+    "projects": {
+      "path": "/projets",
+      "title": "Projets et réalisations | Charmant Nyungu K.",
+      "description": "Une sélection de projets menés par Charmant Nyungu K. : plateformes numériques, solutions d'IA, systèmes d'identification et outils de gestion pour le marché africain.",
+      "keywords": "projets Charmant Nyungu, portfolio consultant, plateformes digitales Afrique, projets technologiques RDC, Clara.ai, Mosala App",
+      "h1": "Projets",
+      "intro": "Plateformes numériques, solutions d'intelligence artificielle, systèmes de gouvernance et outils métiers conçus pour le contexte africain."
+    },
+    "research": {
+      "path": "/recherche/pe2m2e",
+      "title": "Recherche P-E2M2E | Dossier technique | Charmant Nyungu K.",
+      "description": "Le dossier technique P-E2M2E de Charmant Nyungu K. : cryptographie physicalisée, serveur aveugle, annihilation contextuelle et fragmentation dynamique des données.",
+      "keywords": "P-E2M2E, cryptographie physicalisée, recherche cybersécurité, serveur aveugle, chiffrement contextuel, Charmant Nyungu K",
+      "h1": "P-E2M2E : Physicalized End-to-Middle-to-End Cryptography",
+      "intro": "Dossier technique de recherche sur un protocole cryptographique : serveur aveugle, annihilation contextuelle et fragmentation dynamique des données.",
+      "image": "/og-cnk-signature-v3.png"
+    },
+    "courses": {
+      "path": "/package-cours-complet",
+      "title": "Package cours complet | Algorithmique, Python, data, IA, cybersécurité | Charmant Nyungu K.",
+      "description": "Six manuels professionnels de Charmant Nyungu K. : algorithmique, Python, bases de données, architecture logicielle, cybersécurité défensive, data science et IA avancée.",
+      "keywords": "cours Charmant Nyungu, formation Python RDC, algorithmique, bases de données, cybersécurité défensive, data science IA, formation informatique Afrique",
+      "h1": "Package cours complet",
+      "intro": "Six manuels professionnels pour apprendre l'algorithmique, Python, les bases de données, l'architecture logicielle, la cybersécurité défensive, la data science et l'IA."
+    },
+    "manifeste": {
+      "path": "/manifeste/etre-artificiel-autonome-ia-2070",
+      "title": "Manifeste | Être artificiel autonome, l'IA d'ici 2070 | Charmant Nyungu K.",
+      "description": "Le manifeste de Charmant Nyungu K. sur l'émergence de l'être artificiel autonome, l'éthique de l'IA et la cohabitation entre intelligence humaine et artificielle d'ici 2070.",
+      "keywords": "manifeste IA, être artificiel autonome, IA 2070, conscience artificielle, éthique IA, Charmant Nyungu manifeste",
+      "h1": "Être artificiel autonome : l'IA d'ici 2070",
+      "intro": "Un manifeste sur l'autonomie des intelligences artificielles, la conscience encadrée et les enjeux éthiques de leur cohabitation avec l'humain.",
+      "image": "/og-cnk-signature-v3.png"
+    },
+    "tribune": {
+      "path": "/tribune",
+      "title": "Tribune et réflexions | Charmant Nyungu K.",
+      "description": "Analyses de Charmant Nyungu K. sur la souveraineté technologique africaine, le panafricanisme, le leadership et la gouvernance numérique.",
+      "keywords": "tribune Charmant Nyungu, souveraineté technologique Afrique, panafricanisme, gouvernance numérique, leadership africain",
+      "h1": "Tribune",
+      "intro": "Réflexions et analyses sur la souveraineté technologique, le panafricanisme, le leadership et la gouvernance numérique."
+    },
+    "gallery": {
+      "path": "/galerie",
+      "title": "Galerie photos | Charmant Nyungu K.",
+      "description": "Galerie photos de Charmant Nyungu K. : conférences, événements, rencontres professionnelles et moments clés de son parcours.",
+      "keywords": "photos Charmant Nyungu, galerie, conférences Afrique, événements innovation",
+      "h1": "Galerie",
+      "intro": "Conférences, événements, rencontres professionnelles et moments clés du parcours."
+    },
+    "legal": {
+      "path": "/mentions-legales",
+      "title": "Mentions légales et confidentialité | Charmant Nyungu K.",
+      "description": "Mentions légales et politique de confidentialité du site de Charmant Nyungu K. : éditeur, protection des données et conditions d'utilisation.",
+      "keywords": "mentions légales Charmant Nyungu, politique de confidentialité, protection des données",
+      "h1": "Mentions légales",
+      "intro": "Informations sur l'éditeur du site, la protection des données personnelles et les conditions d'utilisation."
+    }
+  }
+}

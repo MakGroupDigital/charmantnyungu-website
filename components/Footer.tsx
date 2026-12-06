@@ -1,17 +1,27 @@
 
 import React from 'react';
-import { navigateToPage } from '../utils/navigation';
+import { getPathForPage, handleInternalLinkClick, navigateToPage, PageType } from '../utils/navigation';
 
 interface FooterProps {
   onNavigate: (p: string) => void;
 }
 
 const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
-  const handleNavigation = (pageId: string) => {
+  const handleNavigation = (pageId: PageType) => {
     onNavigate(pageId);
-    navigateToPage(pageId as Parameters<typeof navigateToPage>[0]);
+    navigateToPage(pageId);
     setTimeout(() => window.scrollTo(0, 0), 10);
   };
+
+  const linkProps = (pageId: PageType) => ({
+    href: getPathForPage(pageId),
+    onClick: (event: React.MouseEvent<HTMLAnchorElement>) => handleInternalLinkClick(event, () => handleNavigation(pageId)),
+  });
+
+  const socialLinks = [
+    { label: 'LinkedIn', href: 'https://cd.linkedin.com/in/charmant-nyungu-k-956970258' },
+    { label: 'WhatsApp', href: 'https://wa.me/243835137837?text=Bonjour%20Charmant' },
+  ];
 
   return (
     <footer id="contact" className="relative overflow-hidden border-t border-white/10 bg-slate-950 py-20 text-white">
@@ -19,16 +29,16 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="lg:col-span-2">
-            <button onClick={() => handleNavigation('home')} className="mb-6 flex items-center gap-4 text-left text-white">
+            <a {...linkProps('home')} className="mb-6 flex items-center gap-4 text-left text-white">
               <span className="footer-signature"><img src="/cnk-signature-ivory.svg?v=3" alt="Charmant Nyungu K." /><small>Innovation & souveraineté numérique</small></span>
-            </button>
+            </a>
             <p className="text-white/62 max-w-sm mb-8 leading-relaxed">
               Bâtissons ensemble les fondations de l'Afrique de demain, un octet à la fois, une idée à la fois.
             </p>
             <div className="flex gap-6">
-              {['LinkedIn', 'Twitter', 'Medium', 'WhatsApp'].map(social => (
-                <a key={social} href={social === 'WhatsApp' ? 'https://wa.me/243835137837?text=Bonjour%20Charmant' : '#'} className="text-white/42 hover:text-amber-300 transition-colors text-[10px] uppercase font-bold tracking-widest">
-                  {social}
+              {socialLinks.map(social => (
+                <a key={social.label} href={social.href} target="_blank" rel="noopener noreferrer me" className="text-white/42 hover:text-amber-300 transition-colors text-[10px] uppercase font-bold tracking-widest">
+                  {social.label}
                 </a>
               ))}
             </div>
@@ -55,15 +65,15 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           <div>
             <h4 className="text-white font-bold mb-6 uppercase text-xs tracking-[0.2em]">Navigation</h4>
             <ul className="space-y-3 text-white/62 text-sm font-medium">
-              <li><button onClick={() => handleNavigation('about')} className="hover:text-amber-600 transition-colors">À Propos</button></li>
-              <li><button onClick={() => handleNavigation('expertise')} className="hover:text-amber-600 transition-colors">Expertise</button></li>
-              <li><button onClick={() => handleNavigation('projects')} className="hover:text-amber-600 transition-colors">Projets</button></li>
-              <li><button onClick={() => handleNavigation('research')} className="hover:text-amber-600 transition-colors">Recherche</button></li>
-              <li><button onClick={() => handleNavigation('courses')} className="hover:text-amber-600 transition-colors">Package cours complet</button></li>
-              <li><button onClick={() => handleNavigation('manifeste')} className="hover:text-amber-600 transition-colors">Manifeste</button></li>
-              <li><button onClick={() => handleNavigation('tribune')} className="hover:text-amber-600 transition-colors">Tribune</button></li>
-              <li><button onClick={() => handleNavigation('gallery')} className="hover:text-amber-600 transition-colors">Galerie</button></li>
-              <li><button onClick={() => handleNavigation('legal')} className="hover:text-amber-600 transition-colors">Mentions Légales</button></li>
+              <li><a {...linkProps('about')} className="hover:text-amber-600 transition-colors">À Propos</a></li>
+              <li><a {...linkProps('expertise')} className="hover:text-amber-600 transition-colors">Expertise</a></li>
+              <li><a {...linkProps('projects')} className="hover:text-amber-600 transition-colors">Projets</a></li>
+              <li><a {...linkProps('research')} className="hover:text-amber-600 transition-colors">Recherche</a></li>
+              <li><a {...linkProps('courses')} className="hover:text-amber-600 transition-colors">Package cours complet</a></li>
+              <li><a {...linkProps('manifeste')} className="hover:text-amber-600 transition-colors">Manifeste</a></li>
+              <li><a {...linkProps('tribune')} className="hover:text-amber-600 transition-colors">Tribune</a></li>
+              <li><a {...linkProps('gallery')} className="hover:text-amber-600 transition-colors">Galerie</a></li>
+              <li><a {...linkProps('legal')} className="hover:text-amber-600 transition-colors">Mentions Légales</a></li>
             </ul>
           </div>
         </div>
@@ -71,8 +81,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-white/38 text-[10px] uppercase font-bold tracking-widest">
           <div>&copy; {new Date().getFullYear()} Charmant Nyungu K. - Tous droits réservés.</div>
           <div className="flex gap-4">
-             <button onClick={() => handleNavigation('legal')}>Politique de Confidentialité</button>
-             <button onClick={() => handleNavigation('legal')}>Mentions Légales</button>
+             <a {...linkProps('legal')}>Politique de Confidentialité</a>
+             <a {...linkProps('legal')}>Mentions Légales</a>
           </div>
         </div>
       </div>

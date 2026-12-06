@@ -13,7 +13,7 @@ const Hero: React.FC<{ onNavigate: (page: string) => void }> = ({ onNavigate }) 
         <div className="official-banner-content">
           <p className="official-banner-label">Site officiel</p>
           <h1 className="official-banner-name">Charmant Nyungu K.</h1>
-          <p className="official-banner-role">Consultant en innovation technologique et en souveraineté numérique, au service des institutions africaines.</p>
+          <p className="official-banner-role">Consultant en souveraineté numérique, j'accompagne les institutions africaines dans leur transformation digitale : diagnostic, feuille de route, architecture de solutions, sécurisation des données et formation des équipes.</p>
           <div className="official-banner-actions">
             <a className="official-btn official-btn-light" href="/a-propos" onClick={(event) => {
               if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

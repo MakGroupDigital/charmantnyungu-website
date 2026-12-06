@@ -1,7 +1,7 @@
 /* TEAM */
 Créateur & Développeur: Charmant Nyungu K.
 Contact: consultant@charmantnyungu.com
-Site: https://charmantnyungu.com
+Site: https://www.charmantnyungu.com
 Localisation: Kinshasa, RDC / Dakar, Sénégal
 
 /* SITE */
@@ -9,7 +9,7 @@ Dernière mise à jour: 2026/01/10
 Standards: HTML5, CSS3, JavaScript ES6+
 Composants: React 19, Vite, TailwindCSS
 Hébergement: Vercel
-Domaine: charmantnyungu.com
+Domaine: www.charmantnyungu.com
 
 /* REMERCIEMENTS */
 Police: Cormorant Garamond, Sora (Google Fonts)

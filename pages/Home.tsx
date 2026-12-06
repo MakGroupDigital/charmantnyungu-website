@@ -5,6 +5,7 @@ import Services from '../components/Services';
 import Vision from '../components/Vision';
 import Advisor from '../components/Advisor';
 import InteractiveSections from '../components/InteractiveSections';
+import { goToPage, handleInternalLinkClick } from '../utils/navigation';
 
 interface HomeProps {
   onNavigate: (p: string) => void;
@@ -39,6 +40,10 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
                 De la conception a la livraison, chaque mission est pensee comme un chantier de transformation durable:
                 gouvernance numerique, architecture de solutions, maitrise des donnees et souverainete operationnelle.
               </p>
+              <p className="-mt-6 mb-10 flex flex-wrap gap-x-8 gap-y-3 text-sm font-bold uppercase tracking-[0.18em] text-amber-800">
+                <a href="/expertise" onClick={(event) => handleInternalLinkClick(event, () => goToPage('expertise'))} className="hover:text-slate-950">Les expertises <span aria-hidden="true">↗</span></a>
+                <a href="/projets" onClick={(event) => handleInternalLinkClick(event, () => goToPage('projects'))} className="hover:text-slate-950">Les réalisations <span aria-hidden="true">↗</span></a>
+              </p>
               <div className="cnk-quiet-list grid sm:grid-cols-2 gap-4">
                  {[
                    { title: "Conception Strategique", desc: "Architecture de solutions prioritaires pour administrations, entreprises et projets a impact." },
@@ -56,7 +61,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
             <div className="cnk-card overflow-hidden rounded-[1.75rem]">
                <div className="grid gap-0 md:grid-cols-[1fr_0.82fr]">
                  <div className="relative min-h-[460px]">
-                   <img src="/photos/IMG_7908.JPG" className="h-full w-full object-cover" alt="Charmant Nyungu K. - Presence institutionnelle" />
+                   <img src="/photos/IMG_7908.JPG" className="h-full w-full object-cover" alt="Charmant Nyungu K. - Presence institutionnelle" loading="lazy" decoding="async" />
                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-900/15 to-transparent"></div>
                    <div className="absolute bottom-0 left-0 right-0 p-6">
                      <div className="text-[11px] font-bold uppercase tracking-[0.28em] text-amber-300">Presence</div>
@@ -137,7 +142,7 @@ const Home: React.FC<HomeProps> = ({ onNavigate }) => {
       <section className="closing-quote py-24 md:py-32 bg-amber-500 relative overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,#f59e0b_0%,#d97706_46%,#0f172a_140%)]"></div>
         <div className="absolute right-0 bottom-0 w-1/3 h-full opacity-[0.35] hidden lg:block">
-          <img src="/photos/IMG_0103.jpg" className="w-full h-full object-cover object-top" alt="Charmant Nyungu K." />
+          <img src="/photos/IMG_0103.jpg" className="w-full h-full object-cover object-top" alt="Charmant Nyungu K." loading="lazy" decoding="async" />
           <div className="absolute inset-0 bg-gradient-to-r from-amber-500 to-transparent"></div>
         </div>
         <div className="max-w-5xl mx-auto px-6 text-center relative z-10">

@@ -96,3 +96,23 @@ export const navigateToPage = (page: PageType) => {
     window.history.pushState({}, '', nextPath);
   }
 };
+
+// Gestionnaire de clic pour les vrais liens <a href="…"> internes :
+// navigation sans rechargement, sauf si l'utilisateur veut ouvrir
+// le lien dans un nouvel onglet (Ctrl/Cmd/Maj/Alt ou clic du milieu).
+export const handleInternalLinkClick = (
+  event: { metaKey: boolean; ctrlKey: boolean; shiftKey: boolean; altKey: boolean; button: number; preventDefault: () => void },
+  go: () => void,
+) => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+  event.preventDefault();
+  go();
+};
+
+// Navigue vers une page depuis un composant qui n'a pas accès à `onNavigate` :
+// App écoute `popstate` et affiche la page correspondant à la nouvelle adresse.
+export const goToPage = (page: PageType) => {
+  navigateToPage(page);
+  window.dispatchEvent(new PopStateEvent('popstate'));
+  window.scrollTo(0, 0);
+};

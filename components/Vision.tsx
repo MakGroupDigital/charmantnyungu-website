@@ -7,9 +7,9 @@ const Vision: React.FC = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
         <div className="order-2 lg:order-1 relative">
             <div className="grid grid-cols-2 gap-4 md:gap-5">
-                <img src="/photos/IMG_0862.jpg" className="h-72 w-full rounded-[1.4rem] border border-white shadow-2xl shadow-slate-900/10 object-cover md:h-[420px]" alt="Charmant Nyungu K. - Vision panafricaine" />
+                <img src="/photos/IMG_0862.jpg" className="h-72 w-full rounded-[1.4rem] border border-white shadow-2xl shadow-slate-900/10 object-cover md:h-[420px]" alt="Charmant Nyungu K. - Vision panafricaine" loading="lazy" decoding="async" />
                 <div className="pt-12 md:pt-20">
-                   <img src="/photos/IMG_1621.jpg" className="h-72 w-full rounded-[1.4rem] border border-white shadow-2xl shadow-slate-900/10 object-cover md:h-[420px]" alt="Charmant Nyungu K. - Innovation technologique" />
+                   <img src="/photos/IMG_1621.jpg" className="h-72 w-full rounded-[1.4rem] border border-white shadow-2xl shadow-slate-900/10 object-cover md:h-[420px]" alt="Charmant Nyungu K. - Innovation technologique" loading="lazy" decoding="async" />
                 </div>
             </div>
             <div className="absolute left-1/2 top-1/2 grid h-40 w-40 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/70 bg-slate-950 text-center text-white shadow-2xl shadow-slate-900/25">

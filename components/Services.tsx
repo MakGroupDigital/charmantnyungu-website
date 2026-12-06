@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { goToPage, handleInternalLinkClick } from '../utils/navigation';
 
 const Services: React.FC = () => {
   const services = [
@@ -44,7 +45,7 @@ const Services: React.FC = () => {
   return (
     <section id="services" className="cnk-section py-24 md:py-32 bg-slate-950 relative overflow-hidden text-white">
       <div className="absolute inset-0 opacity-[0.18]">
-        <img src="/photos/IMG_1837.jpg" className="h-full w-full object-cover" alt="Texture institutionnelle" />
+        <img src="/photos/IMG_1837.jpg" className="h-full w-full object-cover" alt="" loading="lazy" decoding="async" />
         <div className="absolute inset-0 bg-slate-950/80"></div>
       </div>
       <div className="max-w-7xl mx-auto px-6 relative z-10">
@@ -55,6 +56,9 @@ const Services: React.FC = () => {
           </div>
             <p className="text-white/66 max-w-2xl text-lg leading-relaxed lg:ml-auto">
               Une approche rigoureuse qui mêle pragmatisme technique et ambition politique pour une Afrique souveraine.
+              <a href="/expertise" onClick={(event) => handleInternalLinkClick(event, () => goToPage('expertise'))} className="mt-6 block text-sm font-bold uppercase tracking-[0.2em] text-amber-300 hover:text-white">
+                Voir le détail des expertises <span aria-hidden="true">↗</span>
+              </a>
             </p>
         </div>
 

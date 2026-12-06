@@ -352,9 +352,10 @@ button {
 .editorial-brand img {width:39px;height:43px;background:var(--ink);padding:5px;}
 .editorial-brand small {display:block;font-size:8px;letter-spacing:1.25px;text-transform:uppercase;margin-top:4px;font-weight:400;}
 .editorial-desktop-links,.editorial-nav-actions {display:flex;align-items:center;gap:27px;}
-.editorial-desktop-links button {font-size:11px;color:#59655e;padding:8px 0;}
-.editorial-desktop-links button[aria-current] {color:var(--ink);border-bottom:1px solid var(--ink);}
+.editorial-desktop-links button,.editorial-desktop-links a {font-size:11px;color:#59655e;padding:8px 0;}
+.editorial-desktop-links button[aria-current],.editorial-desktop-links a[aria-current] {color:var(--ink);border-bottom:1px solid var(--ink);}
 .editorial-nav-actions .nav-contact {background:var(--ink);color:white;padding:12px 19px;font-size:11px;display:flex;gap:30px;}
+.editorial-desktop-links a:hover,.editorial-brand:hover {color:var(--ink);}
 .editorial-menu-toggle {font-size:11px;color:var(--ink);}
 .editorial-menu {position:absolute;right:4.5%;width:340px;max-width:91%;background:var(--paper);padding:20px 28px;box-shadow:0 20px 40px #183d351a;border:1px solid var(--line);max-height:80vh;overflow:auto;}
 .editorial-menu button,.editorial-menu a {display:flex;width:100%;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0;text-align:left;font-size:13px;}
@@ -440,8 +441,8 @@ button {
 .institutional-site footer {background:#102e28;}
 .institutional-site footer>div.absolute {display:none;}
 .institutional-site footer .text-amber-500 {color:#bccba8;}
-.institutional-site footer button span.text-3xl {font-size:25px;}
-.institutional-site footer button span.italic {font-style:normal;}
+.institutional-site footer button span.text-3xl,.institutional-site footer a span.text-3xl {font-size:25px;}
+.institutional-site footer button span.italic,.institutional-site footer a span.italic {font-style:normal;}
 .institutional-site :focus-visible {outline:2px solid #8c975f;outline-offset:5px;}
 @media(min-width:1500px){.hero-portrait{min-height:580px;}.hero-copy{padding-top:55px;}}
 @media(max-width:1100px){.editorial-desktop-links{gap:15px;}.editorial-brand small{display:none;}.editorial-nav-inner{gap:15px;}.hero-composition{gap:3%;}.hero-actions{gap:15px;}.hero-portrait{min-height:510px;}.vision-note{grid-template-columns:120px 1fr;}.vision-orientations{grid-column:2;}.hero-copy h1{margin-right:0!important;}.hero-intro{font-size:11px;}}
@@ -450,7 +451,7 @@ button {
 .institutional-home #main-content {background:var(--paper);}
 /* Le monogramme comporte sa propre marge de protection. */
 .editorial-brand img {padding:0;width:43px;height:43px;}
-.institutional-site footer button>span:first-child {padding:0;border:0;border-radius:0;}
+.institutional-site footer button>span:first-child,.institutional-site footer a>span:first-child {padding:0;border:0;border-radius:0;}
 @media(max-width:480px){.editorial-brand img{width:35px;height:35px;}}
 /* Signature manuscrite : nom complet, tracés vectoriels sans police distante. */
 .editorial-brand {display:flex;flex-direction:column;align-items:flex-start;gap:3px;flex-shrink:0;}
@@ -485,4 +486,4 @@ button {
 .contact-status {font-size:11px;line-height:1.7;background:#e6ebdf;padding:13px;margin-top:18px;}
 @media(max-width:480px){.contact-dialog{padding:22px;max-height:calc(100dvh - 24px);width:calc(100% - 24px);}.contact-dialog h2{font-size:28px;}.contact-fields{grid-template-columns:1fr;gap:0;}.contact-submit-actions{flex-direction:column;}}
 @media(prefers-reduced-motion:reduce){.contact-dialog[open]{animation:none!important;}}
-@media(max-width:480px){.institutional-site footer .grid>div{min-width:0;}.institutional-site footer button{max-width:100%;}.footer-signature{min-width:0;max-width:100%;}.institutional-site footer .flex.gap-6{flex-wrap:wrap;gap:18px;}.institutional-site footer li{overflow-wrap:anywhere;}}
+@media(max-width:480px){.institutional-site footer .grid>div{min-width:0;}.institutional-site footer button,.institutional-site footer a{max-width:100%;}.footer-signature{min-width:0;max-width:100%;}.institutional-site footer .flex.gap-6{flex-wrap:wrap;gap:18px;}.institutional-site footer li{overflow-wrap:anywhere;}}

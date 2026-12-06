@@ -19,7 +19,7 @@ const Manifeste: React.FC = () => {
   const [downloadCount, setDownloadCount] = useState(0);
   const [shareCount, setShareCount] = useState(0);
   const [statsSource, setStatsSource] = useState<'global' | 'local' | 'syncing'>('syncing');
-  const shareUrl = 'https://charmantnyungu.com/manifeste/etre-artificiel-autonome-ia-2070';
+  const shareUrl = 'https://www.charmantnyungu.com/manifeste/etre-artificiel-autonome-ia-2070';
   const shareTitle = "Etre Artificiel Autonome | L'IA d'ici 2070";
   const shareText = "Decouvrez le manifeste de Charmant Nyungu K. sur l'emergence de l'etre artificiel autonome.";
   const statsMessage = (globalMessage: string) =>

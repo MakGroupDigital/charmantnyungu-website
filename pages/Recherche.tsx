@@ -4,7 +4,7 @@ import { ensureAnonymousUser, realtimeDatabase } from '../services/firebase';
 
 const RESEARCH_PDF = '/recherche/pe2m2e-dossier-technique.pdf';
 const RESEARCH_SOURCE = '/recherche/pe2m2e-dossier-technique-source.md';
-const SHARE_URL = 'https://charmantnyungu.com/recherche/pe2m2e';
+const SHARE_URL = 'https://www.charmantnyungu.com/recherche/pe2m2e';
 const STATS_PATH = 'pe2m2eStats';
 const STORAGE_KEYS = {
   reads: 'pe2m2e_reads_count',

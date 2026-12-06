@@ -1,8 +1,13 @@
 {
   "version": 2,
   "name": "charmantnyungu",
-  "alias": ["charmantnyungu.com", "www.charmantnyungu.com"],
-  "regions": ["cdg1"],
+  "alias": [
+    "charmantnyungu.com",
+    "www.charmantnyungu.com"
+  ],
+  "regions": [
+    "cdg1"
+  ],
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
@@ -96,6 +101,44 @@
       ]
     }
   ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "charmantnyungu.com"
+        }
+      ],
+      "destination": "https://www.charmantnyungu.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/recherche",
+      "destination": "/recherche/pe2m2e",
+      "permanent": true
+    },
+    {
+      "source": "/cours",
+      "destination": "/package-cours-complet",
+      "permanent": true
+    },
+    {
+      "source": "/formations",
+      "destination": "/package-cours-complet",
+      "permanent": true
+    },
+    {
+      "source": "/manifeste",
+      "destination": "/manifeste/etre-artificiel-autonome-ia-2070",
+      "permanent": true
+    },
+    {
+      "source": "/accueil",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/immersive",
@@ -118,27 +161,11 @@
       "destination": "/index.html"
     },
     {
-      "source": "/recherche",
-      "destination": "/index.html"
-    },
-    {
       "source": "/recherche/pe2m2e",
       "destination": "/index.html"
     },
     {
       "source": "/package-cours-complet",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/cours",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/formations",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/manifeste",
       "destination": "/index.html"
     },
     {
