@@ -1,46 +1,10 @@
 
 import React from 'react';
 import PageMasthead from '../components/PageMasthead';
+import expertiseDomains from '../data/expertiseDomains.json';
 
 const Expertise: React.FC = () => {
-  const domains = [
-    {
-      id: "01",
-      title: "Data Science, Analytique et IA",
-      desc: "Au cœur de ses compétences se trouve la maîtrise de la donnée. Charmant conçoit et implémente des systèmes d'analyse avancée pour transformer les données en intelligence décisionnelle.",
-      points: ["Conception de pipelines de données", "Machine Learning & IA appliquée", "Tableaux de bord stratégiques", "Souveraineté des données"]
-    },
-    {
-      id: "02",
-      title: "Innovation et Conception Digitale",
-      desc: "Architecte de solutions complètes, il dirige la création de plateformes web et mobiles adaptées aux besoins africains et internationaux.",
-      points: ["Développement FlutterFlow/Firebase", "Architectures Cloud performantes", "UI/UX adaptatif", "Performance logicielle"]
-    },
-    {
-      id: "03",
-      title: "Cybersécurité et Gouvernance",
-      desc: "Accompagnement dans la mise en place de stratégies de défense robustes. Audit de sécurité et sensibilisation des équipes techniques.",
-      points: ["Audit des risques informatiques", "Sécurisation réseaux & cloud", "Résilience numérique africaine", "Détection d'incidents"]
-    },
-    {
-      id: "04",
-      title: "Stratégie Digitale et Marketing",
-      desc: "Aide les institutions à bâtir une présence impactante combinant storytelling, data marketing et innovation technologique.",
-      points: ["E-réputation & Branding", "Communication institutionnelle", "SEO/SEA stratégique", "Gestion de crise numérique"]
-    },
-    {
-      id: "05",
-      title: "Transformation Numérique",
-      desc: "Diagnostic digital et accompagnement des organisations dans leur mutation organisationnelle progressive et mesurable.",
-      points: ["Digitalisation des processus", "Roadmap technologique", "Accompagnement au changement", "Pilotage de projets complexes"]
-    },
-    {
-      id: "06",
-      title: "Leadership et Jeunesse",
-      desc: "Construction d'une génération consciente. Mentorat pour stimuler l'esprit d'innovation et la responsabilité sociale.",
-      points: ["Mentorat entrepreneurial", "Plaidoyer souveraineté", "Partenariats talents", "Innovation sociale"]
-    }
-  ];
+  const domains = expertiseDomains;
 
   return (
     <div className="inner-page page-expertise">
@@ -70,6 +34,14 @@ const Expertise: React.FC = () => {
 
       {/* Domaines Détaillés */}
       <section className="py-24 max-w-7xl mx-auto px-6">
+        <div className="mb-14 max-w-4xl">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-slate-900">Consultant en transformation digitale, IA et cybersécurité à Kinshasa, en RDC et en Afrique</h2>
+          <p className="text-lg text-slate-600 leading-relaxed">
+            Basé à Kinshasa et à Dakar, Charmant Nyungu K. accompagne les institutions publiques, les entreprises et les projets d'envergure
+            en République démocratique du Congo, au Sénégal et sur le continent : stratégie et souveraineté numérique, data science et
+            intelligence artificielle, cybersécurité, conception de plateformes, stratégie digitale et formation des équipes.
+          </p>
+        </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {domains.map(d => (
             <div key={d.id} className="p-10 rounded-3xl bg-white border border-slate-200 hover:border-amber-500 transition-all group flex flex-col h-full">
