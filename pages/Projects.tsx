@@ -1,18 +1,10 @@
 
 import React from 'react';
 import PageMasthead from '../components/PageMasthead';
+import projectList from '../data/projects.json';
 
 const Projects: React.FC = () => {
-  const projects = [
-    { title: "Clara.ai", desc: "Modèle LLM RH basé sur l'IA : tri de CV, recrutement, entretiens vidéo.", category: "IA / RH" },
-    { title: "Zua-Car", desc: "Solution automobile tout-en-un pour le marché africain.", category: "E-commerce" },
-    { title: "Système Identification Anciens Combattants", desc: "Solution pour l'enregistrement et la gestion sécurisée.", category: "Gouvernance" },
-    { title: "Mosala App", desc: "Application dédiée à l'emploi et à la mise en relation des talents.", category: "Emploi" },
-    { title: "Banho App", desc: "Solution e-commerce adaptée au marché local congolais.", category: "Retail" },
-    { title: "LUQUAV App", desc: "Outil de gestion immobilière et de suivi de construction.", category: "PropTech" },
-    { title: "Imani-Magazine", desc: "Magazine panafricaniste pour une perspective renouvelée.", category: "Edition" },
-    { title: "Système William Booth", desc: "Génération et gestion de cartes d'étudiants intelligentes.", category: "EduTech" }
-  ];
+  const projects = projectList;
 
   return (
     <div className="inner-page page-projects">
